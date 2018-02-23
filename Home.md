@@ -1,9 +1,8 @@
-Welcome to the Mimsy-Bot wiki!
+# Welcome to the Mimsy-Bot wiki!
+_The bot can be adapted for personal use, but it is primarily made for this discord server:_
+_https://discord.gg/kxc95jA _
 
-The bot can be adapted for personal use, but it is primarily made for this discord server:
-https://discord.gg/kxc95jA 
-
-# What it does:
+## What it does:
 **Cleverbot integration** 
     - You can talk to the cleverbot AI in a predetermined channel or with the "!! ai <message>" command
 
@@ -31,7 +30,7 @@ https://discord.gg/kxc95jA
     - Command*: "!! giraffe <Neck height>" Puts a giraffe in the channel with a determined neck length
 * == Command limited to certain users
 
-# ToDo List:
+## ToDo List:
     - Youtube integration: Notify users when Lezappen is streaming
     - Youtube integration: Post link in channel linking to the stream
     - Youtube integration: Post Stream comments to discord channel
