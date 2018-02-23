@@ -3,26 +3,26 @@ _The bot can be adapted for personal use, but it is primarily made for this disc
 _https://discord.gg/kxc95jA _
 
 ## What it does:
-**Cleverbot integration** 
+### **Cleverbot integration** 
        You can talk to the cleverbot AI in a predetermined channel or with the "!! ai <message>" command
 
-**Soundboard** 
+### **Soundboard** 
        Summon it to your voice channel and put in commands in the soundboard channel to play sounds: https://gyazo.com/bc93b7059af09b6e8943333b7b7599d6
 
-**Reactions** 
+### **Reactions** 
      - Reacts to people with "flower" role, first message of the day is a flower
      - Reacts to people with "banana" role, first message of the day is a banana
      - Reacts to people with no role, first message of the day is a random emoji
      - Randomly reacts to messages with comments. (3% chance)
 
-**Server Logging** 
+### **Server Logging** 
      - Can log all server messages to centralised channel
      - Logs messages sent in pm to the bot in a centralised channel.
 
-**Moderation** 
+### **Moderation** 
     - Removes videos posted in unwanted channels, pm's the users with the right information
 
-**Entertainment**
+### **Entertainment**
     - Command: "!! video" Sends a random video to the user in pm
     - Command: "!! fact"  Responds with a false fact about the user
     - Command*: "!! dog"  Puts a dog in the channel 
