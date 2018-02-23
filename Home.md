@@ -31,7 +31,7 @@ _https://discord.gg/kxc95jA _
 
 ## ToDo List:
 ### Youtube integration:
- _Notify users when Lezappen is streaming_
+  - _Notify users when Lezappen is streaming_
   - _Post link in channel linking to the stream_
   - _Post Stream comments to discord channel_
   - _Post comments in discord channel to stream chat_
