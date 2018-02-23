@@ -4,10 +4,10 @@ _https://discord.gg/kxc95jA _
 
 ## What it does:
 **Cleverbot integration** 
-    - You can talk to the cleverbot AI in a predetermined channel or with the "!! ai <message>" command
+      You can talk to the cleverbot AI in a predetermined channel or with the "!! ai <message>" command
 
 **Soundboard** 
-    - Summon it to your voice channel and put in commands in the soundboard channel to play sounds:
+      Summon it to your voice channel and put in commands in the soundboard channel to play sounds:
       https://gyazo.com/bc93b7059af09b6e8943333b7b7599d6
 
 **Reactions** 
