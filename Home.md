@@ -35,4 +35,11 @@ _https://discord.gg/kxc95jA _
   - Youtube integration: Post Stream comments to discord channel
   - Youtube integration: Post comments in discord channel to stream chat
   - Youtube integration: Accumulate channel statistics
+  - Music Bot integration: Allow users to make playlists (one per user planned, Owner can make multiple Public playlists)
+  - Music Bot integration: Allow owner to turn a user playlist into a public playlist
+  - Music Bot integration: Add DJ role that can play playlists / user playlists / public playlists
+  - Music Bot integration: Add DJ role that can play playlists / user playlists
+  - Music Bot integration: Playlist commands: Play/Create/addSong/deleteSong/Clear/Show/Rename...
+  - Music Bot integration: Music bot commands: Volume/addDJ/removeDJ/playRandomPlaylist/Stop/playUser/listPlaylists
+  - Music Bot integration: Music bot commands: publicPlaylist(User) creates public playlist duplicate to users playlist
   - Custom Website that generates pie chart/graphs from stats and outputs generated images usable by the bot/other bots (Long distant project, don't expect this to be implemented)
