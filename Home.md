@@ -30,16 +30,19 @@ _https://discord.gg/kxc95jA _
  *==Command limited to certain users
 
 ## ToDo List:
-  - Youtube integration: _Notify users when Lezappen is streaming_
-  - Youtube integration: _Post link in channel linking to the stream_
-  - Youtube integration: _Post Stream comments to discord channel_
-  - Youtube integration: _Post comments in discord channel to stream chat_
-  - Youtube integration: _Accumulate channel statistics_
-  - Music Bot integration: _Allow users to make playlists (one per user planned, Owner can make multiple Public playlists)_
-  - Music Bot integration: _Allow owner to turn a user playlist into a public playlist_
-  - Music Bot integration: _Add DJ role that can play playlists / user playlists / public playlists_
-  - Music Bot integration: _Add DJ role that can play playlists / user playlists_
-  - Music Bot integration: Playlist commands: _Play/Create/addSong/deleteSong/Clear/Show/Rename..._
-  - Music Bot integration: Music bot commands: _Volume/addDJ/removeDJ/playRandomPlaylist/Stop/playUser/listPlaylists_
-  - Music Bot integration: Music bot commands: _publicPlaylist(User) creates public playlist duplicate to users playlist_
+### Youtube integration:
+ _Notify users when Lezappen is streaming_
+  - _Post link in channel linking to the stream_
+  - _Post Stream comments to discord channel_
+  - _Post comments in discord channel to stream chat_
+  - _Accumulate channel statistics_
+### Music Bot integration: 
+  - _Allow users to make playlists (one per user planned, Owner can make multiple Public playlists)_
+  - _Allow owner to turn a user playlist into a public playlist_
+  - _Add DJ role that can play playlists / user playlists / public playlists_
+  - _Add DJ role that can play playlists / user playlists_
+  - Playlist commands: _Play/Create/addSong/deleteSong/Clear/Show/Rename..._
+  - Music bot commands: _Volume/addDJ/removeDJ/playRandomPlaylist/Stop/playUser/listPlaylists_
+  - Music bot commands: _publicPlaylist(User) creates public playlist duplicate to users playlist_
+### Other:
   - Custom Website that generates pie chart/graphs from stats and outputs generated images usable by the bot/other bots (Long distant project, don't expect this to be implemented)
