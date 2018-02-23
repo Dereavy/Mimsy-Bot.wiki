@@ -27,7 +27,7 @@ _https://discord.gg/kxc95jA _
     - Command: "!! fact"  Responds with a false fact about the user
     - Command*: "!! dog"  Puts a dog in the channel 
     - Command*: "!! giraffe <Neck height>" Puts a giraffe in the channel with a determined neck length
-* == Command limited to certain users
+ *==Command limited to certain users
 
 ## ToDo List:
     - Youtube integration: Notify users when Lezappen is streaming
