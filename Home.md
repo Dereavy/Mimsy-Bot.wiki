@@ -35,8 +35,9 @@ _https://discord.gg/kxc95jA _
 
 ## ToDo List:
 ### Youtube integration:
-  - Command that will toggle the ability to be tagged by the bot when stream goes online: "!! NotifyMe <yes/no>"  
-  **Extended Youtube integration:**_not planned anytime soon_
+  - Command that will toggle the ability to be tagged by the bot when stream goes online: "!! NotifyMe <yes/no>" 
+ 
+  **Extended Youtube integration:** _not planned anytime soon_
   - _Post Stream comments to discord channel_
   - _Post comments in discord channel to stream chat_
 
