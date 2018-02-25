@@ -5,8 +5,8 @@ _https://discord.gg/kxc95jA _
 ## What it does:
 
 ### Youtube integration:
-  - _Notify users when Lezappen is streaming_
-  - _Post link in channel linking to the stream_
+  - Notifies users when (Lezappen) is streaming
+  - Post link in channel linking to the stream
 
 ### **Cleverbot integration** 
   You can talk to the cleverbot AI in a predetermined channel or with the "!! ai <message>" command
