@@ -3,6 +3,11 @@ _The bot can be adapted for personal use, but it is primarily made for this disc
 _https://discord.gg/kxc95jA _
 
 ## What it does:
+
+### Youtube integration:
+  - _Notify users when Lezappen is streaming_
+  - _Post link in channel linking to the stream_
+
 ### **Cleverbot integration** 
   You can talk to the cleverbot AI in a predetermined channel or with the "!! ai <message>" command
 
@@ -28,10 +33,6 @@ _https://discord.gg/kxc95jA _
   - Command*: "!! dog"  Puts a dog in the channel 
   - Command*: "!! giraffe Number" Puts a giraffe in the channel with a determined neck length
  *==Command limited to certain users
-
-### Youtube integration:
-  - _Notify users when Lezappen is streaming_
-  - _Post link in channel linking to the stream_
 
 ## ToDo List:
 ### Youtube integration:
