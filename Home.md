@@ -23,7 +23,7 @@ _https://discord.gg/kxc95jA _
 ### **Server Management** 
   - Can log all server messages to Log channel
   - Logs messages sent in pm to the bot in a Log channel.
-  - Has a suggestions channel where people can suggest with  !! Suggest <suggestion>
+  - Has a suggestions channel where people can suggest with  !! Suggest \<suggestion>
   - Suggestions turn green when reacted to with a  :white_check_mark: emoji by owner.
 
 ### **Moderation** 
