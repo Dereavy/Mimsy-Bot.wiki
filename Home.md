@@ -40,8 +40,10 @@ _https://discord.gg/kxc95jA _
  *==Command limited to certain users
 
 ## ToDo List:
-### Hangman
-  - _create hangman game in pm with  "!! Hangman"_
+
+### Entertainment
+  - _Hangman: Create hangman game in pm with  "!! Hangman"_
+  - _Poll command: Create a poll with Title+designated amount of options_
 
 ### Extended Youtube integration: _not planned anytime soon_
   - _Post Stream comments to discord channel_
