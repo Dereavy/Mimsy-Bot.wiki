@@ -7,6 +7,9 @@ _https://discord.gg/kxc95jA _
 ### Youtube integration:
   - Notifies users when (Lezappen) is streaming
   - Posts link in channel linking to the stream
+  - Command that will toggle the ability to be tagged by the bot when stream goes online: 
+    "!! (un)subscribe" or  "!! (un)follow"
+ 
 
 ### **Cleverbot integration** 
   You can talk to the cleverbot AI in a predetermined channel or with the "!! ai <message>" command
@@ -38,8 +41,7 @@ _https://discord.gg/kxc95jA _
 
 ## ToDo List:
 ### Youtube integration:
-  - Command that will toggle the ability to be tagged by the bot when stream goes online: "!! NotifyMe <yes/no>" 
- 
+
   **Extended Youtube integration:** _not planned anytime soon_
   - _Post Stream comments to discord channel_
   - _Post comments in discord channel to stream chat_
