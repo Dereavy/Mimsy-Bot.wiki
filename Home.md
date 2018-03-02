@@ -40,9 +40,10 @@ _https://discord.gg/kxc95jA _
  *==Command limited to certain users
 
 ## ToDo List:
-### Youtube integration:
+### Hangman
+  - _create hangman game in pm with  "!! Hangman"_
 
-  **Extended Youtube integration:** _not planned anytime soon_
+### Extended Youtube integration: _not planned anytime soon_
   - _Post Stream comments to discord channel_
   - _Post comments in discord channel to stream chat_
 
