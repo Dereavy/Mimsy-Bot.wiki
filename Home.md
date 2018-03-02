@@ -20,9 +20,11 @@ _https://discord.gg/kxc95jA _
   - Reacts to people with no role, first message of the day is a random emoji
   - Randomly reacts to messages with comments. (3% chance)
 
-### **Server Logging** 
-  - Can log all server messages to centralised channel
-  - Logs messages sent in pm to the bot in a centralised channel.
+### **Server Management** 
+  - Can log all server messages to Log channel
+  - Logs messages sent in pm to the bot in a Log channel.
+  - Has a suggestions channel where people can suggest with  !! Suggest <suggestion>
+  - Suggestions turn green when reacted to with a  :white_check_mark: emoji by owner.
 
 ### **Moderation** 
   - Removes videos posted in unwanted channels, pm's the users with the right information
