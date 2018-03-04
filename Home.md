@@ -28,6 +28,8 @@ _https://discord.gg/kxc95jA _
   - Logs messages sent in pm to the bot in a Log channel.
   - Has a suggestions channel where people can suggest with  !! Suggest \<suggestion>
   - Suggestions turn green when reacted to with a  :white_check_mark: emoji by owner.
+  - Suggestions turn red when reacted to with a  :x: emoji by owner.
+  - Suggestions get deleted when reacted to with a  :x: emoji by original creator of the suggestion.
 
 ### **Moderation** 
   - Removes videos posted in unwanted channels, pm's the users with the right information
