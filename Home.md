@@ -5,7 +5,7 @@ _https://discord.gg/kxc95jA _
 ## What it does:
 
 ### Youtube integration:
-  - Notifies users when (Lezappen) is streaming
+  - Notifies users when (Youtube User) is streaming (Channel ID needed)
   - Posts link in channel linking to the stream
   - Command that will toggle the ability to be tagged by the bot when stream goes online: 
     "!! (un)subscribe" or  "!! (un)follow"
