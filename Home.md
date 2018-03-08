@@ -33,6 +33,7 @@ _https://discord.gg/kxc95jA _
 
 ### **Moderation** 
   - Removes videos posted in unwanted channels, pm's the users with the right information
+  - Command: "!! clear <number> <userName#discriminator>" clears the last <number> of messages of user in the channel.
 
 ### **Entertainment**
   - Command: "!! video" Sends a random video to the user in pm
