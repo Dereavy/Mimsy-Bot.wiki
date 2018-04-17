@@ -30,7 +30,8 @@ _https://discord.gg/kxc95jA _
   - Suggestions turn green when reacted to with a  :white_check_mark: emoji by owner.
   - Suggestions turn red when reacted to with a  :x: emoji by owner.
   - Suggestions get deleted when reacted to with a  :x: emoji by original creator of the suggestion.
-
+  - Comments with get deleted when owner reacts with a '☠'
+ emoji
 ### **Moderation** 
   - Removes videos posted in unwanted channels, pm's the users with the right information
   - Command: "!! clear <number> <userName#discriminator>" clears the last <number> of messages of user in the channel.
