@@ -53,11 +53,3 @@ _https://discord.gg/kxc95jA _
 ### Entertainment
   - _Hangman: Create hangman game in pm with  "!! Hangman"_
   - _Poll command: Create a poll with Title+designated amount of options_
-
-### Extended Youtube integration: _not planned anytime soon_
-  - _Post Stream comments to discord channel_
-  - _Post comments in discord channel to stream chat_
-
-### Other:
-  - Custom Website that generates pie chart/graphs from stats and outputs generated images usable by the bot/other bots (Long distant project, don't expect this to be implemented)
-  - _Accumulate channel statistics_
