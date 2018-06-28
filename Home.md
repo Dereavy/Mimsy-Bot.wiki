@@ -32,7 +32,7 @@ _https://discord.gg/kxc95jA _
   - Suggestions get deleted when reacted to with a  :x: emoji by original creator of the suggestion.
   - Comments with get deleted when owner reacts with a :skull_and_crossbones: 
  emoji
-  - Give medals to players for completing certain actions with !! medal <amount> (point name can be changed in config.yml)
+  - Give medals to players for completing certain actions with !! medal \<amount> (point name can be changed in config.yml)
   - See top (5*) players by amount of medals with !! topmedals
   - See how many medals you own with !! getmedals
 
