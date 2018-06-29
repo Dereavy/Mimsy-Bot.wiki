@@ -42,6 +42,8 @@ _https://discord.gg/kxc95jA _
   - Command: "!! warn <userName#discriminator>" Sends a warning to the user and logs to the moderation channel.
 
 ### **Entertainment**
+
+  - Command: "!! Hangman" Create a hangman game in pm.
   - Command: "!! video" Sends a random video to the user in pm
   - Command: "!! fact"  Responds with a false fact about the user
   - Command*: "!! dog"  Puts a dog in the channel 
@@ -51,5 +53,4 @@ _https://discord.gg/kxc95jA _
 ## ToDo List:
 
 ### Entertainment
-  - _Hangman: Create hangman game in pm with  "!! Hangman"_
   - _Poll command: Create a poll with Title+designated amount of options_
