@@ -44,8 +44,9 @@ _https://discord.gg/kxc95jA _
 ### **Entertainment**
 
   - Command: "!! Hangman" Create a hangman game in pm.
-  - Command: "!! video" Sends a random video to the user in pm
-  - Command: "!! fact"  Responds with a false fact about the user
+  - Command: "!! video" Sends a random video to the user in pm.
+  - Command: "!! avatar user" Displays a larger version of the users avatar.
+  - Command: "!! fact"  Responds with a false fact about the user.
   - Command*: "!! dog"  Puts a dog in the channel 
   - Command*: "!! giraffe Number" Puts a giraffe in the channel with a determined neck length
  *==Command limited to certain users
