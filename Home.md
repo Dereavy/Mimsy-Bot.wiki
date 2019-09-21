@@ -11,17 +11,18 @@ _https://discord.gg/kxc95jA _
     "!! (un)subscribe" or  "!! (un)follow"
  
 
-### **Cleverbot integration** 
+### **Cleverbot integration**  (Removed since Cleverbot is no longer a free service)
   You can talk to the cleverbot AI in a predetermined channel or with the "!! ai \<message>" command
 
 ### **Soundboard** 
   Summon it to your voice channel and put in commands in the soundboard channel to play sounds: https://gyazo.com/bc93b7059af09b6e8943333b7b7599d6
 
-### **Reactions** 
+### **Behaviour** 
   - Reacts to people with "flower" role, first message of the day is a flower
   - Reacts to people with "banana" role, first message of the day is a banana
   - Reacts to people with no role, first message of the day is a random emoji
   - Randomly reacts to messages with comments. (3% chance)
+  - Follows members with VIP role (set in the config) in voice channels.
 
 ### **Server Management** 
   - Can log all server messages to Log channel
@@ -42,14 +43,15 @@ _https://discord.gg/kxc95jA _
   - Command: "!! warn <userName#discriminator>" Sends a warning to the user and logs to the moderation channel.
 
 ### **Entertainment**
-
   - Command: "!! Hangman" Create a hangman game in pm.
   - Command: "!! video" Sends a random video to the user in pm.
   - Command: "!! avatar user" Displays a larger version of the users avatar.
   - Command: "!! fact"  Responds with a false fact about the user.
   - Command*: "!! dog"  Puts a dog in the channel 
   - Command*: "!! giraffe Number" Puts a giraffe in the channel with a determined neck length
- *==Command limited to certain users
+  - Command: "!! sb text" Makes Mimsy say the text in a mocking tone
+  - Command: "!! rb text" Inserts color codes into text to make it rainbow coloured in an mc client.
+           *==Command limited to certain users
 
 ## ToDo List:
 
